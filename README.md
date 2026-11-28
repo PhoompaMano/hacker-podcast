@@ -136,3 +136,12 @@ pnpm run deploy
 ## 免责声明
 
 本项目与 Hacker News 和 Y Combinator 没有任何关联。"Hacker News" 是 Y Combinator 的注册商标。
+
+
+## 💡 Notes
+For research & learning only. Model outputs are not guaranteed correct.
+## 🤝 Contributing
+PRs for prompt optimization and bug fixes are welcome.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
